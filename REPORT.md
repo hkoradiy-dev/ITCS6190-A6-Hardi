@@ -23,8 +23,7 @@ Account used (own account on the free plan, or Learner Lab): own on account on f
 The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output logs):
 
 ```
-<img width="1091" height="689" alt="Screenshot 2026-12-03 at 2 14 04 PM" src="https://github.com/user-attachments/assets/99b43b11-9f78-415c-a54a-ab4629b75fed" />
-<img width="899" height="304" alt="Screenshot 2026-12-03 at 2 13 01 PM" src="https://github.com/user-attachments/assets/faf1097f-0a3e-4c34-84d0-74b10aa234b7" />
+
 
 ```
 
