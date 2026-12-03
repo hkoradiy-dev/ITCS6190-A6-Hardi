@@ -27,8 +27,8 @@ The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output l
 
 ```
 
-![Glue run](screenshots/1_glue_run.png)
-![S3 partitions](screenshots/2_s3_partitions.png)
+![Glue run](screenshots/glue.png)
+![S3 partitions](screenshots/s3_partitions.png)
 
 Duration of the run, number of workers, and your estimate of what the run cost (Glue bills
 per DPU-hour; a G.1X worker is 1 DPU; look up the current price for `us-east-2`):
