@@ -27,8 +27,8 @@ The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output l
 
 ```
 
-![Glue run](screenshots/glue.png)
-![S3 partitions](screenshots/s3_partitions.png)
+![Glue run](screenshots/1_glue_run.png)
+![S3 partitions](screenshots/2_s3_partitions.png)
 
 Duration of the run, number of workers, and your estimate of what the run cost (Glue bills
 per DPU-hour; a G.1X worker is 1 DPU; look up the current price for `us-east-2`):
@@ -84,7 +84,7 @@ The result of each query is in `results/`. One sentence on what each result tell
 its Data scanned:<img width="1096" height="678" alt="Screenshot 2026-12-03 at 2 15 46 PM" src="https://github.com/user-attachments/assets/51d0aa2e-ad07-4949-8f69-ee7045a8fbcf" />
 
 
-- Query 1:Data scanned: 6.26 KB.  -> Airport had the highest trip count in the returned results, with 5,683 trips and $150,650.71 revenue.
+- Query 1:Data scanned: 6.26 KB.  -> Airport generated the highest revenue ($150,650.71) even though it had fewer trips than Downtown. This is because its average revenue per trip was higher, approximately $26.51 compared with Downtown's $19.88. This suggests that Airport trips had higher fares, possibly because they covered longer distances.
 
 - Query 2: Card payments had the highest number of trips (29,894), while cash payments had the highest average fare ($19.06). Data scanned: 287.06 KB
 
@@ -153,6 +153,7 @@ what it needs: read `raw/`, write `processed/`, in your bucket only.
       "Effect": "Allow",
       "Action": [
         "s3:PutObject",
+        "s3:DeleteObject",
         "s3:AbortMultipartUpload",
         "s3:ListMultipartUploadParts"
       ],
